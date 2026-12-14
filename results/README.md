@@ -1,5 +1,3 @@
-# Source Code
+# Experimental Results
 
-This directory contains the C# source code of the GA-RuleMiner project.
-
-The implementation includes the genetic algorithm and baseline classifiers CART and RIPPER.
+This directory contains the results of experiments, cross-validation metrics and algorithm comparisons.

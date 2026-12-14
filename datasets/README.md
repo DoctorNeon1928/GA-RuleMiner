@@ -1,5 +1,10 @@
-# Source Code
+# Datasets
 
-This directory contains the C# source code of the GA-RuleMiner project.
+This directory contains the datasets used for training, testing and evaluating GA-RuleMiner.
 
-The implementation includes the genetic algorithm and baseline classifiers CART and RIPPER.
+Datasets:
+- Iris
+- Wine
+- Breast Cancer
+- Diabetes
+- Synthetic-Noise
